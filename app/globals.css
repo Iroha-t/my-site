@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  min-height: 100dvh;
+}
+
+::selection {
+  background-color: rgb(254 215 170 / 0.55);
+  color: rgb(28 25 23);
+}
